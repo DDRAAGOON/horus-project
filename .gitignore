@@ -1,0 +1,8 @@
+backend/.env
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/media/
+backend/staticfiles/
+قواعد البيانات/*.sqlite3-shm
+قواعد البيانات/*.sqlite3-wal

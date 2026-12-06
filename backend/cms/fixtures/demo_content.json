@@ -1,0 +1,523 @@
+{
+  "settings": {
+    "company_name_en": "HORUS",
+    "company_name_ar": "حورس",
+    "default_language": "en",
+    "tagline_en": "Software development & digital solutions.",
+    "tagline_ar": "تطوير البرمجيات والحلول الرقمية.",
+    "description_en": "HORUS designs and builds websites, web and mobile applications, custom software and AI solutions for ambitious organisations.",
+    "description_ar": "تصمم حورس وتبني المواقع وتطبيقات الويب والجوال والبرمجيات المخصصة وحلول الذكاء الاصطناعي للمؤسسات الطموحة.",
+    "vision_en": "To be the partner organisations trust when technology has to work flawlessly — building software that is elegant, secure and built to last.",
+    "vision_ar": "أن نكون الشريك الذي تثق به المؤسسات عندما يجب أن تعمل التقنية بلا أخطاء — نبني برمجيات أنيقة وآمنة ومصممة لتدوم.",
+    "mission_en": "We combine strategy, design and engineering in one accountable team to ship digital products that are secure, fast and genuinely useful.",
+    "mission_ar": "نجمع بين الاستراتيجية والتصميم والهندسة في فريق واحد مسؤول لإطلاق منتجات رقمية آمنة وسريعة ومفيدة فعلاً.",
+    "address_en": "Cairo, Egypt",
+    "address_ar": "القاهرة، مصر",
+    "email": "hello@horus.dev",
+    "phone": "+20 100 000 0000",
+    "whatsapp": "+201000000000",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "PostgreSQL",
+      "AWS",
+      "Flutter",
+      "Next.js",
+      "Docker",
+      "Figma"
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/horus",
+      "x": "https://x.com/horus",
+      "github": "https://github.com/horus",
+      "instagram": "https://instagram.com/horus"
+    }
+  },
+  "services": [
+    {
+      "slug": "web-development",
+      "icon": "globe",
+      "title_en": "Website development",
+      "title_ar": "تطوير المواقع الإلكترونية",
+      "summary_en": "Fast, accessible marketing sites and content platforms that represent your brand with confidence.",
+      "summary_ar": "مواقع تعريفية ومنصات محتوى سريعة وسهلة الوصول تمثّل علامتك بثقة.",
+      "description_en": "We design and build websites that load quickly, rank well and are effortless to update.\nFrom corporate sites to editorial platforms, every page is crafted for clarity, accessibility and conversion.",
+      "description_ar": "نصمم ونبني مواقع سريعة التحميل وجيدة في نتائج البحث وسهلة التحديث.\nمن المواقع المؤسسية إلى منصات المحتوى، كل صفحة مصممة للوضوح وسهولة الوصول والتحويل.",
+      "features_en": [
+        "Responsive design",
+        "CMS & content editing",
+        "SEO foundations",
+        "Analytics setup"
+      ],
+      "features_ar": [
+        "تصميم متجاوب",
+        "نظام إدارة محتوى",
+        "أساسيات تحسين محركات البحث",
+        "إعداد التحليلات"
+      ],
+      "image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=modern%20corporate%20website%20interface%20on%20a%20laptop%20screen%20dark%20theme&image_size=landscape_4_3"
+    },
+    {
+      "slug": "web-applications",
+      "icon": "layout-dashboard",
+      "title_en": "Web applications",
+      "title_ar": "تطبيقات الويب",
+      "summary_en": "Product-grade web apps with dashboards, roles and workflows that scale with your business.",
+      "summary_ar": "تطبيقات ويب بمستوى المنتجات مع لوحات تحكم وأدوار وسير عمل ينمو مع أعمالك.",
+      "description_en": "We build complex, data-driven web applications — dashboards, portals and internal tools — with clean architecture and thoughtful UX.",
+      "description_ar": "نبني تطبيقات ويب معقدة تعتمد على البيانات — لوحات تحكم وبوابات وأدوات داخلية — ببنية نظيفة وتجربة استخدام مدروسة.",
+      "features_en": [
+        "Role-based access",
+        "REST & GraphQL APIs",
+        "Real-time features",
+        "Automated testing"
+      ],
+      "features_ar": [
+        "صلاحيات حسب الدور",
+        "واجهات REST و GraphQL",
+        "ميزات لحظية",
+        "اختبارات مؤتمتة"
+      ],
+      "image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=saas%20web%20application%20dashboard%20dark%20ui%20charts%20and%20tables&image_size=landscape_4_3"
+    },
+    {
+      "slug": "mobile-apps",
+      "icon": "smartphone",
+      "title_en": "Mobile applications",
+      "title_ar": "تطبيقات الجوال",
+      "summary_en": "Native-quality iOS and Android apps from a single, well-tested codebase.",
+      "summary_ar": "تطبيقات iOS و Android بجودة أصلية من قاعدة كود واحدة مجرّبة.",
+      "description_en": "Cross-platform mobile apps that feel native, ship fast and stay maintainable — from onboarding to offline support and push notifications.",
+      "description_ar": "تطبيقات جوال متعددة المنصات تبدو أصلية وتُطلق بسرعة وتبقى سهلة الصيانة — من التسجيل إلى العمل دون اتصال والإشعارات.",
+      "features_en": [
+        "iOS & Android",
+        "Offline support",
+        "Push notifications",
+        "App store release"
+      ],
+      "features_ar": [
+        "iOS و Android",
+        "دعم دون اتصال",
+        "إشعارات فورية",
+        "النشر على المتاجر"
+      ],
+      "image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=mobile%20app%20screens%20on%20two%20smartphones%20dark%20ui&image_size=landscape_4_3"
+    },
+    {
+      "slug": "custom-software",
+      "icon": "code",
+      "title_en": "Custom software",
+      "title_ar": "برمجيات مخصصة",
+      "summary_en": "Bespoke systems and integrations built around how your organisation actually works.",
+      "summary_ar": "أنظمة وتكاملات مخصصة مبنية على طريقة عمل مؤسستك فعلياً.",
+      "description_en": "When off-the-shelf tools don't fit, we build custom software that fits your processes — with integrations into the systems you already use.",
+      "description_ar": "عندما لا تناسبك الأدوات الجاهزة، نبني برمجيات مخصصة تتلاءم مع عملياتك — مع تكاملات مع الأنظمة التي تستخدمها بالفعل.",
+      "features_en": [
+        "Process automation",
+        "Third-party integrations",
+        "Legacy modernisation",
+        "Documentation"
+      ],
+      "features_ar": [
+        "أتمتة العمليات",
+        "تكاملات خارجية",
+        "تحديث الأنظمة القديمة",
+        "توثيق تقني"
+      ],
+      "image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=software%20engineering%20code%20on%20a%20screen%20dark%20theme&image_size=landscape_4_3"
+    },
+    {
+      "slug": "ai-automation",
+      "icon": "brain-circuit",
+      "title_en": "AI & automation",
+      "title_ar": "الذكاء الاصطناعي والأتمتة",
+      "summary_en": "Practical AI features and automation that remove busywork and unlock insight.",
+      "summary_ar": "ميزات ذكاء اصطناعي عملية وأتمتة تقلل العمل الروتيني وتكشف الرؤى.",
+      "description_en": "We integrate language models, search and automation into real products — grounded in your data, with guardrails and evaluation.",
+      "description_ar": "ندمج نماذج اللغة والبحث والأتمتة في منتجات حقيقية — مستندة إلى بياناتك ومع ضوابط وتقييم.",
+      "features_en": [
+        "LLM integration",
+        "RAG & search",
+        "Workflow automation",
+        "Evaluation & guardrails"
+      ],
+      "features_ar": [
+        "دمج نماذج اللغة",
+        "البحث والتوليد المعزز",
+        "أتمتة سير العمل",
+        "التقييم والضوابط"
+      ],
+      "image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=artificial%20intelligence%20neural%20network%20visual%20dark%20navy%20gold&image_size=landscape_4_3"
+    },
+    {
+      "slug": "ui-ux-design",
+      "icon": "pen-tool",
+      "title_en": "UI/UX design",
+      "title_ar": "تصميم واجهات وتجربة المستخدم",
+      "summary_en": "Research-led interfaces and design systems that make complex products feel simple.",
+      "summary_ar": "واجهات قائمة على البحث وأنظمة تصميم تجعل المنتجات المعقدة تبدو بسيطة.",
+      "description_en": "From discovery and wireframes to a polished design system, we make sure your product is intuitive, consistent and on-brand.",
+      "description_ar": "من الاستكشاف والمخططات الأولية إلى نظام تصميم متكامل، نضمن أن يكون منتجك بديهياً ومتسقاً ومتوافقاً مع علامتك.",
+      "features_en": [
+        "User research",
+        "Wireframes & prototypes",
+        "Design systems",
+        "Usability testing"
+      ],
+      "features_ar": [
+        "أبحاث المستخدم",
+        "مخططات ونماذج أولية",
+        "أنظمة تصميم",
+        "اختبارات قابلية الاستخدام"
+      ],
+      "image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=UX%20design%20wireframes%20and%20color%20palette%20on%20a%20desk%20dark%20theme&image_size=landscape_4_3"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "atlas-commerce",
+      "title_en": "Atlas Commerce",
+      "title_ar": "أطلس كوميرس",
+      "summary_en": "A headless e-commerce platform handling thousands of orders a day.",
+      "summary_ar": "منصة تجارة إلكترونية مستقلة تتعامل مع آلاف الطلبات يومياً.",
+      "description_en": "Atlas Commerce needed to move off a limiting legacy storefront.\nWe rebuilt the platform headless, with a fast storefront, a custom checkout and an operations dashboard the team actually enjoys using.",
+      "description_ar": "احتاجت أطلس كوميرس للانتقال من متجر قديم محدود.\nأعدنا بناء المنصة بشكل مستقل، مع واجهة متجر سريعة وصفحة دفع مخصصة ولوحة عمليات يحب الفريق استخدامها.",
+      "category": "ecommerce",
+      "client_name": "Atlas Retail Group",
+      "completion_date": "2025-09-18",
+      "external_url": "https://example.com",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Stripe",
+        "PostgreSQL"
+      ],
+      "is_featured": true,
+      "features_en": [
+        "Headless storefront",
+        "Custom checkout",
+        "Inventory sync",
+        "Ops dashboard"
+      ],
+      "features_ar": [
+        "واجهة متجر مستقلة",
+        "صفحة دفع مخصصة",
+        "مزامنة المخزون",
+        "لوحة عمليات"
+      ],
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=modern%20e-commerce%20website%20storefront%20dark%20ui%20on%20a%20laptop&image_size=landscape_4_3",
+      "project_images": [
+        {
+          "id": "atlas-1",
+          "alt": "Storefront",
+          "sort_order": 0,
+          "url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=e-commerce%20product%20listing%20page%20dark%20ui&image_size=landscape_4_3"
+        },
+        {
+          "id": "atlas-2",
+          "alt": "Checkout",
+          "sort_order": 1,
+          "url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=online%20checkout%20page%20dark%20ui%20clean&image_size=landscape_4_3"
+        }
+      ]
+    },
+    {
+      "slug": "meridian-mobile",
+      "title_en": "Meridian Banking App",
+      "title_ar": "تطبيق ميريديان البنكي",
+      "summary_en": "A consumer banking app with budgeting, transfers and biometric security.",
+      "summary_ar": "تطبيق مصرفي للأفراد مع الميزانية والتحويلات والأمان الحيوي.",
+      "description_en": "Meridian wanted a mobile experience that felt instant and trustworthy.\nWe delivered a cross-platform app with biometric login, real-time notifications and a clear budgeting tool.",
+      "description_ar": "أرادت ميريديان تجربة جوال تبدو فورية وموثوقة.\nقدّمنا تطبيقاً متعدد المنصات مع تسجيل دخول حيوي وإشعارات لحظية وأداة ميزانية واضحة.",
+      "category": "mobile",
+      "client_name": "Meridian Bank",
+      "completion_date": "2025-06-02",
+      "external_url": null,
+      "technologies": [
+        "Flutter",
+        "Dart",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "is_featured": true,
+      "features_en": [
+        "Biometric login",
+        "Instant transfers",
+        "Spending insights",
+        "Push notifications"
+      ],
+      "features_ar": [
+        "تسجيل دخول حيوي",
+        "تحويلات فورية",
+        "تحليلات الإنفاق",
+        "إشعارات فورية"
+      ],
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=fintech%20mobile%20banking%20app%20ui%20on%20smartphone%20dark%20theme&image_size=landscape_4_3",
+      "project_images": []
+    },
+    {
+      "slug": "northwind-analytics",
+      "title_en": "Northwind Analytics",
+      "title_ar": "نورث ويند للتحليلات",
+      "summary_en": "An AI-assisted analytics suite that turns raw data into decisions.",
+      "summary_ar": "حزمة تحليلات مدعومة بالذكاء الاصطناعي تحوّل البيانات الخام إلى قرارات.",
+      "description_en": "Northwind's teams were drowning in raw data.\nWe built an analytics suite with natural-language exploration and automated reporting that surfaces what matters.",
+      "description_ar": "كانت فرق نورث ويند تغرق في البيانات الخام.\nبنينا حزمة تحليلات مع استكشاف باللغة الطبيعية وتقارير مؤتمتة تُبرز ما يهم.",
+      "category": "ai",
+      "client_name": "Northwind",
+      "completion_date": "2025-11-11",
+      "external_url": "https://example.com",
+      "technologies": [
+        "Python",
+        "React",
+        "OpenAI",
+        "ClickHouse"
+      ],
+      "is_featured": true,
+      "features_en": [
+        "Natural-language queries",
+        "Automated reports",
+        "Anomaly alerts",
+        "Role-based access"
+      ],
+      "features_ar": [
+        "استعلامات باللغة الطبيعية",
+        "تقارير مؤتمتة",
+        "تنبيهات الشذوذ",
+        "صلاحيات حسب الدور"
+      ],
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=AI%20analytics%20dashboard%20dark%20ui%20with%20graphs%20and%20charts&image_size=landscape_4_3",
+      "project_images": []
+    },
+    {
+      "slug": "carepoint-portal",
+      "title_en": "CarePoint Patient Portal",
+      "title_ar": "بوابة كير بوينت للمرضى",
+      "summary_en": "A secure patient portal with appointments, records and messaging.",
+      "summary_ar": "بوابة مرضى آمنة مع المواعيد والسجلات والمراسلة.",
+      "description_en": "CarePoint needed a secure, accessible portal for patients.\nWe delivered scheduling, records and secure messaging with strict access controls and a fully bilingual interface.",
+      "description_ar": "احتاجت كير بوينت بوابة آمنة وسهلة الوصول للمرضى.\nقدّمنا الجدولة والسجلات والمراسلة الآمنة مع ضوابط وصول صارمة وواجهة ثنائية اللغة بالكامل.",
+      "category": "webapp",
+      "client_name": "CarePoint Health",
+      "completion_date": "2025-03-27",
+      "external_url": null,
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "is_featured": false,
+      "features_en": [
+        "Online booking",
+        "Medical records",
+        "Secure messaging",
+        "Bilingual UI"
+      ],
+      "features_ar": [
+        "حجز إلكتروني",
+        "السجلات الطبية",
+        "مراسلة آمنة",
+        "واجهة ثنائية اللغة"
+      ],
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=healthcare%20patient%20portal%20web%20interface%20dark%20theme&image_size=landscape_4_3",
+      "project_images": []
+    },
+    {
+      "slug": "fleetops",
+      "title_en": "FleetOps Platform",
+      "title_ar": "منصة فليت أوبس",
+      "summary_en": "Real-time logistics tracking and dispatch for a national fleet.",
+      "summary_ar": "تتبع وإرسال لوجستي لحظي لأسطول وطني.",
+      "description_en": "FleetOps coordinates hundreds of vehicles daily.\nWe built a live tracking and dispatch platform with route optimisation and driver mobile apps.",
+      "description_ar": "تنسّق فليت أوبس مئات المركبات يومياً.\nبنينا منصة تتبع وإرسال مباشرة مع تحسين المسارات وتطبيقات جوال للسائقين.",
+      "category": "software",
+      "client_name": "FleetOps Logistics",
+      "completion_date": "2025-08-05",
+      "external_url": null,
+      "technologies": [
+        "React",
+        "Mapbox",
+        "Go",
+        "PostgreSQL"
+      ],
+      "is_featured": false,
+      "features_en": [
+        "Live tracking",
+        "Dispatch board",
+        "Route optimisation",
+        "Driver app"
+      ],
+      "features_ar": [
+        "تتبع مباشر",
+        "لوحة إرسال",
+        "تحسين المسارات",
+        "تطبيق السائق"
+      ],
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=logistics%20tracking%20map%20dashboard%20dark%20ui&image_size=landscape_4_3",
+      "project_images": []
+    },
+    {
+      "slug": "habitat-realty",
+      "title_en": "Habitat Realty",
+      "title_ar": "هيبيتات العقارية",
+      "summary_en": "A bilingual property marketplace with map search and virtual tours.",
+      "summary_ar": "سوق عقاري ثنائي اللغة مع بحث على الخريطة وجولات افتراضية.",
+      "description_en": "Habitat wanted to stand out in a crowded market.\nWe built a fast, bilingual marketplace with map-based search, saved searches and virtual tours.",
+      "description_ar": "أرادت هيبيتات التميز في سوق مزدحم.\nبنينا سوقاً سريعاً ثنائي اللغة مع بحث على الخريطة وبحوث محفوظة وجولات افتراضية.",
+      "category": "web",
+      "client_name": "Habitat Realty",
+      "completion_date": "2025-01-15",
+      "external_url": "https://example.com",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "Mapbox",
+        "Supabase"
+      ],
+      "is_featured": false,
+      "features_en": [
+        "Map search",
+        "Saved searches",
+        "Virtual tours",
+        "Bilingual"
+      ],
+      "features_ar": [
+        "بحث على الخريطة",
+        "بحوث محفوظة",
+        "جولات افتراضية",
+        "ثنائي اللغة"
+      ],
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=real%20estate%20property%20listing%20website%20dark%20ui&image_size=landscape_4_3",
+      "project_images": []
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "author_name": "Sarah Mitchell",
+      "author_role_en": "CTO, Atlas Retail Group",
+      "author_role_ar": "المدير التقني، مجموعة أطلس",
+      "company": "Atlas Retail Group",
+      "avatar_url": null,
+      "quote_en": "HORUS rebuilt our storefront without a single day of downtime. The result is faster, cleaner and our team genuinely enjoys running it.",
+      "quote_ar": "أعادت حورس بناء متجرنا دون أي توقف. النتيجة أسرع وأنظف وفريقنا يستمتع فعلاً بإدارته."
+    },
+    {
+      "id": "t2",
+      "author_name": "Omar Al-Rashid",
+      "author_role_en": "Head of Digital, Meridian Bank",
+      "author_role_ar": "مدير القطاع الرقمي، بنك ميريديان",
+      "company": "Meridian Bank",
+      "avatar_url": null,
+      "quote_en": "Clear communication, honest estimates and engineering we can rely on. Exactly what we needed.",
+      "quote_ar": "تواصل واضح وتقديرات صادقة وهندسة نستطيع الاعتماد عليها. بالضبط ما احتجنا إليه."
+    },
+    {
+      "id": "t3",
+      "author_name": "Lena Novak",
+      "author_role_en": "Founder, Northwind",
+      "author_role_ar": "المؤسِّسة، نورث ويند",
+      "company": "Northwind",
+      "avatar_url": null,
+      "quote_en": "They turned an ambitious AI idea into a product our customers actually use every day.",
+      "quote_ar": "حوّلوا فكرة ذكاء اصطناعي طموحة إلى منتج يستخدمه عملاؤنا كل يوم فعلاً."
+    }
+  ],
+  "blog_categories": [
+    {
+      "id": "c1",
+      "slug": "engineering",
+      "name_en": "Engineering",
+      "name_ar": "الهندسة"
+    },
+    {
+      "id": "c2",
+      "slug": "design",
+      "name_en": "Design",
+      "name_ar": "التصميم"
+    },
+    {
+      "id": "c3",
+      "slug": "ai",
+      "name_en": "AI",
+      "name_ar": "الذكاء الاصطناعي"
+    }
+  ],
+  "posts": [
+    {
+      "id": "p1",
+      "slug": "shipping-fast-without-breaking-things",
+      "title_en": "Shipping fast without breaking things",
+      "title_ar": "الإطلاق السريع دون إفساد أي شيء",
+      "excerpt_en": "How small, well-tested increments and clear ownership let teams move quickly and safely.",
+      "excerpt_ar": "كيف تتيح الزيادات الصغيرة المُختبرة والملكية الواضحة للفرق التحرك بسرعة وأمان.",
+      "content_en": "<p>Speed and stability are not opposites — they are both outcomes of the same discipline: small, well-understood changes.</p><h2>Start smaller than you think</h2><p>Every change should be easy to review, easy to test and easy to undo. When a change is small, its risk is small too.</p><h2>Automate the boring parts</h2><p>Tests, linting and deployments should run the same way every time. Automation is what lets a team move quickly without fear.</p><blockquote>Fast teams are not reckless; they have simply removed the reasons to be slow.</blockquote><h2>Own the outcome</h2><p>When one team owns design, build and support, feedback loops shorten and quality rises.</p>",
+      "content_ar": "<p>السرعة والاستقرار ليسا نقيضين — بل هما نتيجة نفس الانضباط: تغييرات صغيرة ومفهومة جيداً.</p><h2>ابدأ أصغر مما تتخيل</h2><p>يجب أن يكون كل تغيير سهل المراجعة وسهل الاختبار وسهل التراجع. عندما يكون التغيير صغيراً يكون خطره صغيراً أيضاً.</p><h2>أتمتة الأجزاء المملة</h2><p>يجب أن تعمل الاختبارات والفحص والنشر بالطريقة نفسها كل مرة. الأتمتة هي ما يسمح للفريق بالتحرك بسرعة دون خوف.</p><blockquote>الفرق السريعة ليست متهورة، بل أزالت فقط أسباب البطء.</blockquote><h2>امتلك النتيجة</h2><p>عندما يمتلك فريق واحد التصميم والبناء والدعم، تقصر حلقات التغذية الراجعة وترتفع الجودة.</p>",
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=abstract%20navy%20and%20gold%20technology%20background%20minimal&image_size=landscape_16_9",
+      "published_at": "2025-09-30T09:00:00.000Z",
+      "author_name": "HORUS Team",
+      "tags": [
+        "engineering",
+        "process"
+      ],
+      "category_id": "c1"
+    },
+    {
+      "id": "p2",
+      "slug": "design-systems-that-last",
+      "title_en": "Design systems that actually last",
+      "title_ar": "أنظمة تصميم تدوم فعلاً",
+      "excerpt_en": "A design system is a product, not a document. Here is how we keep ours alive.",
+      "excerpt_ar": "نظام التصميم منتج وليس مستنداً. إليك كيف نبقيه حياً.",
+      "content_en": "<p>A design system only earns its keep when teams use it without being asked.</p><h2>Tokens before components</h2><p>Colour, spacing and type decisions should live in one place, so the whole product moves together.</p><h2>Document the why</h2><p>Components without guidance get reinvented. Short, clear guidance keeps usage consistent.</p>",
+      "content_ar": "<p>نظام التصميم لا يستحق وجوده إلا عندما تستخدمه الفرق دون أن يُطلب منها.</p><h2>الرموز قبل المكوّنات</h2><p>يجب أن تعيش قرارات الألوان والمسافات والخطوط في مكان واحد، لتتحرك كل الواجهة معاً.</p><h2>وثّق السبب</h2><p>المكوّنات بدون إرشاد يُعاد اختراعها. الإرشاد القصير والواضح يحافظ على الاتساق.</p>",
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=design%20system%20color%20swatches%20and%20type%20scale%20dark%20theme&image_size=landscape_16_9",
+      "published_at": "2025-08-14T09:00:00.000Z",
+      "author_name": "HORUS Team",
+      "tags": [
+        "design",
+        "ui"
+      ],
+      "category_id": "c2"
+    },
+    {
+      "id": "p3",
+      "slug": "ai-features-users-trust",
+      "title_en": "Building AI features users trust",
+      "title_ar": "بناء ميزات ذكاء اصطناعي يثق بها المستخدمون",
+      "excerpt_en": "Grounding, guardrails and transparency turn a clever demo into a dependable feature.",
+      "excerpt_ar": "الاستناد إلى البيانات والضوابط والشفافية تحوّل العرض الذكي إلى ميزة يُعتمد عليها.",
+      "content_en": "<p>Users forgive a model that says “I don't know”. They do not forgive confident nonsense.</p><h2>Ground it in real data</h2><p>Retrieval over your own content keeps answers relevant and verifiable.</p><h2>Show your sources</h2><p>When a feature can point to where an answer came from, trust grows quickly.</p>",
+      "content_ar": "<p>يتسامح المستخدمون مع نموذج يقول «لا أعرف». لكنهم لا يتسامحون مع ثقة زائفة.</p><h2>استند إلى بيانات حقيقية</h2><p>الاسترجاع من محتواك الخاص يبقي الإجابات ذات صلة وقابلة للتحقق.</p><h2>اعرض المصادر</h2><p>عندما تستطيع الميزة الإشارة إلى مصدر الإجابة، تنمو الثقة بسرعة.</p>",
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=artificial%20intelligence%20concept%20dark%20navy%20gold%20abstract&image_size=landscape_16_9",
+      "published_at": "2025-07-21T09:00:00.000Z",
+      "author_name": "HORUS Team",
+      "tags": [
+        "ai",
+        "product"
+      ],
+      "category_id": "c3"
+    },
+    {
+      "id": "p4",
+      "slug": "performance-is-a-feature",
+      "title_en": "Performance is a feature",
+      "title_ar": "الأداء ميزة",
+      "excerpt_en": "Why we treat speed as a product requirement, not a cleanup task.",
+      "excerpt_ar": "لماذا نتعامل مع السرعة كمتطلب للمنتج وليس مهمة تنظيف لاحقة.",
+      "content_en": "<p>Every extra second costs conversions, attention and trust.</p><h2>Measure first</h2><p>Real user monitoring shows where time actually goes.</p><h2>Budget it</h2><p>A performance budget keeps speed from quietly eroding as features pile up.</p>",
+      "content_ar": "<p>كل ثانية إضافية تكلفك تحويلات وانتباهًا وثقة.</p><h2>قِس أولاً</h2><p>مراقبة المستخدم الحقيقي تُظهر أين يذهب الوقت فعلاً.</p><h2>ضع ميزانية للأداء</h2><p>ميزانية الأداء تمنع تآكل السرعة بهدوء مع تراكم الميزات.</p>",
+      "cover_image_url": "https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=performance%20speed%20gauge%20abstract%20dark%20navy%20gold&image_size=landscape_16_9",
+      "published_at": "2025-06-09T09:00:00.000Z",
+      "author_name": "HORUS Team",
+      "tags": [
+        "engineering",
+        "performance"
+      ],
+      "category_id": "c1"
+    }
+  ]
+}

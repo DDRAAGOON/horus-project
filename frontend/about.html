@@ -1,0 +1,34 @@
+<!doctype html>
+{% load static %}
+<html lang="en" dir="ltr" class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — HORUS</title>
+    <meta name="description" content="HORUS builds websites, web apps, mobile apps, custom software and AI solutions." />
+    <meta name="author" content="HORUS" />
+    <meta name="theme-color" content="#0b1020" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="{% static 'assets/styles.css' %}" />
+    {% include "google-auth-meta.html" %}
+    <link rel="icon" href="{% static 'favicon.ico' %}" type="image/x-icon" />
+  </head>
+  <body data-page="about">
+    <div class="flex min-h-screen flex-col">
+      <div id="site-header-slot"></div>
+      <main id="main" class="flex-1"></main>
+      <div id="site-footer-slot"></div>
+    </div>
+    <script src="{% static 'assets/i18n.js' %}"></script>
+    <script src="{% static 'assets/data.js' %}"></script>
+    <script src="{% static 'assets/icons.js' %}"></script>
+    <script src="{% static 'assets/google-signin.js' %}"></script>
+    <script src="{% static 'assets/site.js' %}"></script>
+    <script src="{% static 'assets/pages/about.js' %}"></script>
+  </body>
+</html>

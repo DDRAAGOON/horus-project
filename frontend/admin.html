@@ -1,0 +1,104 @@
+<!doctype html>
+{% load static %}
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#050811" />
+    <title>HORUS Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="{% static 'assets/admin.css' %}" />
+    <link rel="icon" href="{% static 'favicon.ico' %}" type="image/x-icon" />
+  </head>
+  <body
+    class="horus-admin"
+    data-admin-page
+    data-admin-name="{{ admin_name }}"
+    data-admin-email="{{ admin_email }}"
+    data-admin-user-id="{{ admin_user_id }}"
+    data-admin-is-superuser="{{ admin_is_superuser|yesno:'true,false' }}"
+  >
+    <aside class="ha-sidebar" id="ha-sidebar">
+      <a class="ha-brand" href="/admin/" aria-label="HORUS Admin home">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22.5" />
+          <path d="M7 22c5.5-6 11.2-9 17-9s11.5 3 17 9c-5.5 5.4-11.2 8-17 8s-11.5-2.6-17-8Z" />
+          <circle cx="24" cy="21.5" r="4.6" />
+          <circle class="ha-brand-pupil" cx="24" cy="21.5" r="1.6" />
+        </svg>
+        <span>HORUS</span>
+        <small>ADMIN</small>
+      </a>
+
+      <nav class="ha-nav" aria-label="Admin navigation">
+        <a href="/admin/" data-nav="dashboard" data-label="Dashboard">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg><span>Dashboard</span>
+        </a>
+        <a href="/admin/projects" data-nav="projects" data-label="Projects">
+          <svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18M10 12v2h4v-2"/></svg><span>Projects</span>
+        </a>
+        <a href="/admin/services" data-nav="services" data-label="Services">
+          <svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg><span>Services</span>
+        </a>
+        <a href="/admin/blog" data-nav="blog" data-label="Blog posts">
+          <svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><span>Blog posts</span>
+        </a>
+        <a href="/admin/categories" data-nav="categories" data-label="Blog categories">
+          <svg viewBox="0 0 24 24"><path d="M4 4h7v7H4zM14 14h6v6h-6zM15 4h5v5h-5zM7.5 14v6M4 17h7M17.5 9v5"/></svg><span>Blog categories</span>
+        </a>
+        <a href="/admin/inquiries" data-nav="inquiries" data-label="Inquiries">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><path d="M2 10h20M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2M11 14h2"/></svg><span>Inquiries</span>
+        </a>
+        <a href="/admin/testimonials" data-nav="testimonials" data-label="Testimonials">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16v13H9l-5 4V4Z"/><path d="M9 9c0-1 .8-1.8 1.8-1.8S13 8 13 9c0 1.5-1.5 1.7-1.5 3M11.5 14.5h.01M16 9c0-1 .8-1.8 1.8-1.8S20 8 20 9c0 1.5-1.5 1.7-1.5 3"/></svg><span>Testimonials</span>
+        </a>
+        <a href="/admin/media" data-nav="media" data-label="Media library">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>Media library</span>
+        </a>
+        <a href="/admin/settings" data-nav="settings" data-superuser-only data-label="Website settings">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.6a8 8 0 0 1-1.5.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.5-.9l-1.7.6-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.6a8 8 0 0 1 1.5-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.5.9l1.7-.6 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.7Z"/></svg><span>Website settings</span>
+        </a>
+        <a href="/admin/users" data-nav="users" data-superuser-only data-label="Admin users">
+          <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM20 8v6M17 11h6"/></svg><span>Admin users</span>
+        </a>
+      </nav>
+
+      <div class="ha-sidebar-footer">
+        <div class="ha-identity">
+          <div data-account-name>{{ admin_name }}</div>
+          <span data-account-role>{% if admin_is_superuser %}ADMINISTRATOR{% else %}EDITOR{% endif %}</span>
+        </div>
+        <a class="ha-sidebar-link" href="/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M14 3h7v7M10 14 21 3M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></svg><span data-label="View website">View website</span>
+        </a>
+        <form method="post" action="/account/logout/">
+          {% csrf_token %}
+          <button class="ha-sidebar-link" type="submit">
+            <svg viewBox="0 0 24 24"><path d="M10 17l5-5-5-5M15 12H3M21 4v16"/></svg><span data-label="Sign out">Sign out</span>
+          </button>
+        </form>
+        <button type="button" class="ha-language" id="ha-language">文&nbsp; العربية</button>
+      </div>
+    </aside>
+
+    <main class="ha-main">
+      <header class="ha-mobile-header">
+        <button type="button" id="ha-menu-toggle" aria-label="Open navigation">☰</button>
+        <a class="ha-mobile-brand" href="/admin/">HORUS <small>ADMIN</small></a>
+      </header>
+      <div class="ha-page" id="ha-page" aria-live="polite">
+        <div class="ha-loading"><span class="ha-spinner"></span></div>
+      </div>
+    </main>
+
+    <div id="ha-overlay-root"></div>
+    <div class="ha-toast" id="ha-toast" role="status" aria-live="polite"></div>
+    <script src="{% static 'assets/admin.js' %}" defer></script>
+  </body>
+</html>
